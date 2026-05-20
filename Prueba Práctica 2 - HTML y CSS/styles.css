@@ -1,0 +1,131 @@
+:root{
+      --bg-main:#2f2f2f;
+      --bg-card:#383535;
+      --bg-header:#160e4b;
+      --border:#4a4a4a;
+      --text:#ffffff;
+      --text-secondary:#9d9d9d;
+      --primary:#db4e84;
+      --input-bg:#2d2d2d;
+    }
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    body{
+      background:#dcdcdc;
+    }
+
+    .card{
+      width:560px;
+      background:var(--bg-card);
+      border:1px solid var(--border);
+      color:var(--text);
+    }
+
+    .card-header{
+      background:var(--bg-header);
+      padding:30px;
+      display:flex;
+      align-items:center;
+      gap:20px;
+    }
+
+    .header-text h1{
+      font-size:2rem;
+      margin-bottom:5px;
+    }
+
+    .header-text p{
+      color:var(--text-secondary);
+    }
+
+    .form-container{
+      padding:30px;
+    }
+
+    .form-group{
+      display:flex;
+      flex-direction:column;
+      margin-bottom:25px;
+    }
+
+    label{
+      margin-bottom:10px;
+      color:var(--text-secondary);
+      font-weight:bold;
+    }
+
+    input{
+      padding:16px;
+      border-radius:10px;
+      border:1px solid var(--border);
+      background:var(--input-bg);
+      color:var(--text);
+    }
+
+    input::placeholder{
+      color:#a19f9f;
+    }
+
+    .passwords{
+      display:flex;
+      gap: 20px;
+    }
+
+    .passwords .form-group{
+      flex:1;
+    }
+
+    .level-buttons{
+      display:flex;
+      gap:20px;
+    }
+
+    .level-buttons input{
+      display:none;
+    }
+
+    .level-buttons label{
+      border:1px solid var(--border);
+      border-radius:30px;
+      padding:10px 25px;
+      cursor:pointer;
+      color:var(--text);
+      transition:0.3s;
+    }
+
+    .submit-btn{
+      width:100%;
+      border:none;
+      border-radius:12px;
+      background:var(--bg-card);
+      border:1px solid var(--border);
+      color:var(--text);
+      font-size:1.2rem;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+      margin-top:20px;
+    }
+
+    .submit-btn:hover{
+      background:var(--primary);
+      border-color:var(--primary);
+    }
+
+    .footer{
+      border-top:1px solid var(--border);
+      padding:25px;
+      text-align:center;
+      color:var(--text-secondary);
+    }
+
+    .footer a{
+      text-decoration:none;
+      color: var(--primary);
+    }

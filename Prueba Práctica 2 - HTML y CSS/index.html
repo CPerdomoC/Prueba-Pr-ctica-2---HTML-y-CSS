@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Prueba Práctica 2 - HTML y CSS</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+
+    <header class="card-header">
+      <div class="logo">R</div>
+
+      <div class="header-text">
+        <h1>Crear cuenta</h1>
+        <p>Accede a todos los recursos del curso</p>
+      </div>
+    </header>
+
+    <section class="form-container">
+      <form>
+        <div class="form-group">
+          <label for="nombre">Nombre Completo</label>
+          <input type="text" id="nombre"placeholder="Ej. Alejandro López Santos" required>
+        </div>
+
+        <div class="form-group">
+          <label for="correo">Correo Electrónico</label>
+          <input type="email", id="correo", placeholder="nombre@ejemplo.com", required>
+        </div>
+
+        <div class="passwords">
+          <div class="form-group">
+            <label for="password">Contraseña</label>
+            <input type="password", id="password", placeholder="••••••••", required>
+          </div>
+
+          <div class="form-group">
+            <label for="confirmar">Confirma</label>
+            <input type="password", id="confirmar", placeholder="••••••••", required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Nivel</label>
+          
+          <div class="level-buttons">
+            <input type="radio", name="nivel", id="principiante">
+            <label for="principiante">Principiante</label>
+
+            <input type="radio", name="nivel", id="intermedio">
+            <label for="intermedio">Intermedio</label>
+            
+            <input type="radio" name="nivel" id="avanzado">
+            <label for="avanzado">Avanzado</label>
+          </div>
+        </div>
+
+        <button type="submit" class="submit-btn">Crear mi cuenta -></button>
+
+      </form>
+    </section>
+
+    <footer class="footer">
+      ¿Ya tienes cuenta?
+      <a href="#">Inicia sesión aquí</a>
+    </footer>
+  </main>
+</body>
+</html>
